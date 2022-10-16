@@ -32,7 +32,7 @@
 
 ### More Info
 * [MVP Features Document](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/wiki/MVP-Features-Document)
-* [API Documentation](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/wiki/_new)
+* [API Documentation](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/wiki/API-Documentation)
 * [Database Schema](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/blob/main/backend/assets/airbnb_dbdiagram.png) 
 * Redux State Pseudocode
 
