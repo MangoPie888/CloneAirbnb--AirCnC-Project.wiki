@@ -1,6 +1,27 @@
 # Welcome to the CloneAirbnb--AirCnC-Project wiki!
 ![](https://www.autismeurope.org/wp-content/uploads/2017/08/first-project.jpg)
 
+## Introduction
+
+
+## Used Technologies
+
+
+## How to launch the full application locally
+
+
+## Showcase
+
+
+## More Info
+### Feature document
+### API documentation
+### Database schema 
+### Redux state pseudocode
+
+
+
+
 
 
 
