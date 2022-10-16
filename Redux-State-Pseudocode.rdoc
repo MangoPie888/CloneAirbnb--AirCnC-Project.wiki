@@ -1,4 +1,4 @@
-((*Redux State Example*))
+Redux State Example
 
 
 
