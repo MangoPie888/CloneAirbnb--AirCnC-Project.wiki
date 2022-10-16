@@ -1,0 +1,1 @@
+![Database Schema Image](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/blob/main/backend/assets/airbnb_dbdiagram.png?raw=true)
