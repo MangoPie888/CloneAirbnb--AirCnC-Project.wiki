@@ -1,3 +1,5 @@
+# Redux State Example
+
 {
     entities: {
         users: {
