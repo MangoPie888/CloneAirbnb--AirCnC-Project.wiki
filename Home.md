@@ -3,20 +3,38 @@
 
 ### Introduction
 
+
+***
+
+
 ### Used Technologies
+
+
+
+***
+
 
 
 ### How to launch the full application locally
 
 
+
+***
+
+
 ### Showcase
 
 
+
+***
+
+
+
 ### More Info
-Feature document
-API documentation
-Database schema 
-Redux state pseudocode
+* Feature document
+* API documentation
+* Database schema 
+* Redux state pseudocode
 
 
 
