@@ -2,7 +2,7 @@
 
 ***
 
-{
+  {
     entities: {
         users: {
             1: {
@@ -67,4 +67,4 @@
             review: ['Please fill out all fields']
         }
     }
-}
+  }
