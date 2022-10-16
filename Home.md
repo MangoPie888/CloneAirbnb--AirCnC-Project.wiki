@@ -32,8 +32,8 @@
 
 ### More Info
 * Feature document
-* API documentation
-*[Database schema](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/blob/main/backend/assets/airbnb_dbdiagram.png) 
+* [API documentation](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/tree/main/backend#readme)
+* [Database schema](https://github.com/MangoPie888/CloneAirbnb--AirCnC-Project/blob/main/backend/assets/airbnb_dbdiagram.png) 
 * Redux state pseudocode
 
 
