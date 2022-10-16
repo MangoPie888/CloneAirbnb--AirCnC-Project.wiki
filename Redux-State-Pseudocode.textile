@@ -2,7 +2,7 @@
 
 ***
 
-* {
+ {
     entities: {
         users: {
             1: {
