@@ -26,9 +26,9 @@
 
 ***
 ### 4. Reviews(10/19/2022 2 days)
-All reviews are visible to users (READ)
-Users can write reviews on a spot (CREATE)
-User can delete their review when they log in (DELETE)
+* All reviews are visible to users (READ)
+* Users can write reviews on a spot (CREATE)
+* User can delete their review when they log in (DELETE)
 
 
 
