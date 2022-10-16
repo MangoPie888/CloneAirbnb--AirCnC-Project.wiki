@@ -2,7 +2,7 @@
 
 ***
 
-  {
+* {
     entities: {
         users: {
             1: {
@@ -11,6 +11,7 @@
                 lastName: 'User',
                 email: "demouser@gmail.com",
                 username: 'Demo',
+                password: 'password',
                 token: 'xxxxx'
 
              }
@@ -67,4 +68,4 @@
             review: ['Please fill out all fields']
         }
     }
-  }
+}
