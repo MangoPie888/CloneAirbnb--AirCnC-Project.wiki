@@ -2,72 +2,109 @@ Redux State Example
 
 
 
- {
-    session: {
-        users: {
-            1: {
-                id: 1, 
-                firstName: 'Demo',
-                lastName: 'User',
-                email: "demouser@gmail.com",
-                username: 'Demo',
-                password: 'password',
-                token: 'xxxxx'
-
-             }
+{
+  session: {
+    user: {
+      id: 1,
+      firstName: 'Daniel',
+      lastName: 'Robbins',
+      email: 'demo@user.io',
+      username: 'Demo-lition'
+    }
+  },
+  allSpots: {
+    '1': {
+      id: 1,
+      ownerId: 1,
+      address: '1345 silva Road',
+      city: 'Joshua Tree',
+      state: 'California',
+      country: 'United States',
+      lat: 30.0978,
+      lng: -29.2983,
+      name: 'The Kellogg House',
+      description: 'This is the famous Kellogg Doolittle estate.',
+      price: 999,
+      createdAt: '2022-11-15T03:51:21.000Z',
+      updatedAt: '2022-11-15T03:51:21.000Z',
+      avgRating: 5,
+      previewImage: 'https://a0.muscache.com/im/pictures/1f6c495e-b877-4a48-9f2c-d8012f640166.jpg?im_w=1200'
+    }},
+  currentSpots: {
+    '1': {
+      id: 1,
+      ownerId: 1,
+      address: '1345 silva Road',
+      city: 'Joshua Tree',
+      state: 'California',
+      country: 'United States',
+      lat: 30.0978,
+      lng: -29.2983,
+      name: 'The Kellogg House',
+      description: 'This is the famous Kellogg Doolittle estate.',
+      price: 999,
+      createdAt: '2022-11-15T03:51:21.000Z',
+      updatedAt: '2022-11-15T03:51:21.000Z',
+      aveRating: 5,
+      previewImage: 'https://a0.muscache.com/im/pictures/1f6c495e-b877-4a48-9f2c-d8012f640166.jpg?im_w=1200'
+    },},
+  singleSpot: {
+   '1': {
+      id: 1,
+      ownerId: 1,
+      address: '1345 silva Road',
+      city: 'Joshua Tree',
+      state: 'California',
+      country: 'United States',
+      lat: 30.0978,
+      lng: -29.2983,
+      name: 'The Kellogg House',
+      description: 'This is the famous Kellogg Doolittle estate.',
+      price: 999,
+      createdAt: '2022-11-15T03:51:21.000Z',
+      updatedAt: '2022-11-15T03:51:21.000Z',
+      SpotImages: [
+        {
+          id: 1,
+          url: 'https://a0.muscache.com/im/pictures/1f6c495e-b877-4a48-9f2c-d8012f640166.jpg?im_w=1200',
+          preview: true
         }
-        spots: {
-          spot: {
-            1:  {
-                "id": 1,
-                "ownerId": 1,
-                "address": "123 Disney Lane",
-                "city": "San Francisco",
-                "state": "California",
-                "country": "United States of America",
-                "lat": 37.7645358,
-                "lng": -122.4730327,
-                "name": "App Academy",
-                "description": "Place where web developers are created",
-                "price": 123,
-                "createdAt": "2021-11-19 20:39:36",
-                "updatedAt": "2021-11-19 20:39:36",
-                "avgRating": 4.5,
-                "previewImage": "image url"
-              }
-            }
-        }
-        reviews: {
-           review:{
-            1:   {
-                "id": 1,
-                "userId": 1,
-                "spotId": 1,
-                "review": "This was an awesome spot!",
-                "stars": 5,
-                "createdAt": "2021-11-19 20:39:36",
-                "updatedAt": "2021-11-19 20:39:36" ,
-                "User": {
-                  "id": 1,
-                  "firstName": "John",
-                  "lastName": "Smith"
-                },
-                "ReviewImages": [
-                  {
-                    "id": 1,
-                    "url": "image url"
-                  }
-                ],
-              }
-           }
-        }
-        ui: {
-            modal: 'login'
+      ],
+      Owner: {
+        id: 1,
+        firstName: 'Daniel',
+        lastName: 'Robbins'
+      },
+      numReviews: 1,
+      avgStarRating: 5
+    }
+  },
+},
+  spotReviews: {
+   '1': {
+      id: 1,
+      spotId: 1,
+      userId: 2,
+      review: 'The house is great',
+      stars: 5,
+      createdAt: '2022-11-15T03:51:22.000Z',
+      updatedAt: '2022-11-15T03:51:22.000Z',
+      User: {
+        id: 2,
+        firstName: 'Arran',
+        lastName: 'Summer'
+      },
+      ReviewImages: [
+        {
+          id: 1,
+          url: 'fghfg.png'
         },
-  
-        errors: {
-            login: ['Invalid credentials'],
-            review: ['Please fill out all fields']
+        {
+          id: 2,
+          url: 'sdfsd.png'
         }
-    
+      ]
+    }
+  }
+}
 }
